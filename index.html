@@ -68,6 +68,7 @@ pink: {
 50: '#fff5f7',
 100: '#fce7f3',
 200: '#fbcfe8',
+250: '#f0abfc',
 300: '#f472b6',
 400: '#e11d48',
 500: '#db2777',
@@ -153,40 +154,40 @@ lottemochi
 </div>
 
 <div class="space-y-4">
-<div class="virtual-card relative bg-gradient-to-br from-pink-500 to-pink-600 rounded-[24px] p-5 shadow-lg shadow-pink-500/20 overflow-hidden cursor-pointer border border-pink-400/30" onclick="copyText('2101753533', this, 'kbank')">
+<div class="virtual-card relative bg-gradient-to-br from-pink-400 to-pink-500 rounded-[24px] p-5 shadow-lg shadow-pink-500/20 overflow-hidden cursor-pointer border border-pink-300/30" onclick="copyText('2101753533', this, 'kbank')">
 <svg class="absolute -right-6 -bottom-6 w-32 h-32 text-white opacity-10 transform -rotate-12 pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
 <div class="relative z-10 flex flex-col gap-4">
 <div class="flex justify-between items-center">
 <div class="bg-white/20 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20">
 <span class="text-white font-bold text-sm tracking-wider">Kasikorn</span>
 </div>
-<button class="kbank-btn bg-white text-pink-600 text-[12px] font-bold px-4 py-2 rounded-full flex items-center gap-1.5 shadow-sm pointer-events-none">
+<button class="kbank-btn bg-white text-pink-500 text-[12px] font-bold px-4 py-2 rounded-full flex items-center gap-1.5 shadow-sm pointer-events-none">
 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
 คัดลอก
 </button>
 </div>
 <div class="mt-2">
-<div class="text-pink-100 text-[11px] font-medium mb-1 drop-shadow-sm">กสิกรไทย (ปานชนก สีแสง)</div>
+<div class="text-pink-50 text-[11px] font-medium mb-1 drop-shadow-sm">กสิกรไทย (ปานชนก สีแสง)</div>
 <div class="text-white font-bold text-[22px] tracking-widest leading-none drop-shadow-md">210-1-75353-3</div>
 </div>
 </div>
 </div>
 
-<div class="virtual-card relative bg-gradient-to-br from-pink-300 to-pink-400 rounded-[24px] p-5 shadow-lg shadow-pink-400/20 overflow-hidden cursor-pointer border border-pink-200/50" onclick="copyText('0614874241', this, 'true')">
+<div class="virtual-card relative bg-gradient-to-br from-pink-200 to-pink-300 rounded-[24px] p-5 shadow-lg shadow-pink-300/20 overflow-hidden cursor-pointer border border-pink-100/50" onclick="copyText('0614874241', this, 'true')">
 <svg class="absolute -left-6 -top-6 w-32 h-32 text-white opacity-20 transform rotate-12 pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
 <div class="relative z-10 flex flex-col gap-4">
 <div class="flex justify-between items-center">
 <div class="bg-white/20 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20">
 <span class="text-white font-bold text-sm tracking-wider">TruemoneyWallet</span>
 </div>
-<button class="true-btn bg-white text-pink-500 text-[12px] font-bold px-4 py-2 rounded-full flex items-center gap-1.5 shadow-sm pointer-events-none">
+<button class="true-btn bg-white text-pink-400 text-[12px] font-bold px-4 py-2 rounded-full flex items-center gap-1.5 shadow-sm pointer-events-none">
 <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
 คัดลอก
 </button>
 </div>
 <div class="mt-2">
-<div class="text-pink-50 text-[11px] font-medium mb-1 drop-shadow-sm">ทรูมันนี่ (ปานชนก สีแสง)</div>
-<div class="text-white font-bold text-[22px] tracking-widest leading-none drop-shadow-md">061-487-4241</div>
+<div class="text-pink-600 text-[11px] font-semibold mb-1 drop-shadow-sm">ทรูมันนี่ (ปานชนก สีแสง)</div>
+<div class="text-pink-700 font-bold text-[22px] tracking-widest leading-none drop-shadow-md">061-487-4241</div>
 </div>
 </div>
 </div>
@@ -250,10 +251,11 @@ buttonElement.innerHTML = `
 buttonElement.classList.replace('bg-white', 'bg-white/20');
 buttonElement.classList.replace('text-pink-600', 'text-white');
 buttonElement.classList.replace('text-pink-500', 'text-white');
+buttonElement.classList.replace('text-pink-400', 'text-white');
 setTimeout(() => {
 buttonElement.innerHTML = originalHtml;
 buttonElement.classList.replace('bg-white/20', 'bg-white');
-buttonElement.classList.replace('text-white', type === 'kbank' ? 'text-pink-600' : 'text-pink-500');
+buttonElement.classList.replace('text-white', type === 'kbank' ? 'text-pink-500' : 'text-pink-400');
 }, 2000);
 } catch (err) {
 console.error('ไม่สามารถคัดลอกได้ :', err);
